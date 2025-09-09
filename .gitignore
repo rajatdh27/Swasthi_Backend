@@ -1,0 +1,76 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Environment Variables ###
+.env
+.env.local
+.env.production
+
+### Application specific ###
+logs/
+*.log
+application-local.yml
+
+### Claude Code ###
+CLAUDE.md
+.claude/
+claude_history/
+
+### Sensitive Files ###
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.truststore
+**/secrets/
+**/credentials/
+application-production.yml
+application-prod.yml
+*.properties.local
+*.properties.prod
+database.properties
+jwt-secret.properties
+api-keys.properties
+
+### Database ###
+*.db
+*.sqlite
+*.sqlite3
+
+### Backup Files ###
+*.bak
+*.backup
+*.sql.gz
+*.dump
